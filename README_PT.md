@@ -61,6 +61,6 @@ Para testar outra pintura sem editar o código novamente, substitua apenas a có
 
 ## Autoria e colaboração
 
-Criação artística e condução das oficinas por FABX Art. As pinturas dos participantes são de autoria de seus respectivos criadores. O ChatGPT auxiliou na pesquisa, na programação e na elaboração da documentação.
+Concepção artística, pinturas apresentadas neste repositório, desenvolvimento da experiência interativa e condução das oficinas por FABX Art. O ChatGPT auxiliou na pesquisa, na programação e na elaboração da documentação.
 
 Compartilho o código para que outras pessoas possam estudar como o gesto se transforma em imagem e som. São bem-vindos relatos de novas experiências, perguntas e propostas de outras relações entre corpo, pintura e tecnologia. Ao compartilhar uma variação, identifique as mudanças e preserve os créditos da obra, das imagens e das bibliotecas utilizadas.

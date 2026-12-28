@@ -61,6 +61,6 @@ To try another painting without editing the code again, replace only the copy at
 
 ## Authorship and collaboration
 
-Artistic concept and workshops by FABX Art. Participants created the paintings and retain credit for their work. ChatGPT assisted with research, programming and documentation.
+Artistic concept, paintings featured in this repository, development of the interactive experience and workshop facilitation by FABX Art. ChatGPT assisted with research, programming and documentation.
 
 I share the code so others can study how a gesture becomes image and sound. I welcome accounts of new experiments, questions and proposals for exploring other relationships between bodies, painting and technology. When sharing a variation, describe your changes and credit the artwork, images and libraries used.
